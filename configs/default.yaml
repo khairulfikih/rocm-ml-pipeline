@@ -1,0 +1,21 @@
+# Training Configuration
+epochs: 20
+batch_size: 64
+lr: 0.001
+mixed_precision: true
+data_dir: ./data
+checkpoint_dir: ./checkpoints
+
+# Model
+model: resnet50
+num_classes: 10
+pretrained: true
+
+# Optimizer
+optimizer: adamw
+weight_decay: 0.01
+scheduler: cosine
+
+# Data
+image_size: 224
+num_workers: 4
